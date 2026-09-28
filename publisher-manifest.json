@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "fb146f0811a850c87d762251",
+  "owner": "x7wmu5dqa",
+  "repo": "page-48218f483a66e887ebb9dd58",
+  "title": "365VPN",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "48218f483a66e887ebb9dd58",
+      "a": "365VPN",
+      "b": "",
+      "entity": "365VPN",
+      "brand": "365VPN",
+      "separator": "",
+      "path": "index.html",
+      "hash": "444f7e3e72d40b9d17518ad64b2fdff1939fd3aa732abb0764f145d5830392b9",
+      "content": {
+        "keyword1": "365VPN",
+        "keyword2": "",
+        "primary_entity": "365VPN",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "365VPN 官网介绍机场订阅与网络加速用法，覆盖使用场景、操作说明、客户端下载入口及常见问题，便于你完成加速器配置与日常维护。",
+          "AI_DESCRIPTION": "365VPN 官网介绍机场订阅与网络加速用法，覆盖使用场景、操作说明、客户端下载入口及常见问题，便于你完成加速器配置与日常维护。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}html,body{max-width:100%;overflow-x:hidden}body{font-family:PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif;background:#f4efe4;color:#1c3329;line-height:1.75;font-size:17px}a{color:#245c43;text-decoration:underline}header{background:#1b4332;color:#f6f1e7;padding:16px 18px}header .brand{font-size:20px;font-weight:700;letter-spacing:.04em}nav{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:10px}nav a{color:#e8f0ea;text-decoration:none;font-size:14px;border-bottom:1px solid rgba(232,240,234,.35);padding-bottom:2px}.wrap{max-width:1080px;margin:0 auto;padding:24px 16px 48px}main{display:block}.kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#2d6a4f;font-weight:700;margin-bottom:8px}h1{font-size:30px;line-height:1.25;color:#14281f;margin:0 0 14px}h2{font-size:22px;line-height:1.35;color:#1b4332;margin:0 0 12px}h3{font-size:18px;color:#245c43;margin:18px 0 8px}.lead{font-size:18px;color:#2a3f36;margin-bottom:18px}.grid{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}.col-main{flex:1 1 620px;min-width:0}.col-side{flex:1 1 280px;min-width:0}.paper{background:#fffdf8;border:1px solid #ddd4c4;padding:22px 20px;margin-bottom:20px}.note{border-left:4px solid #2d6a4f;padding:10px 14px;background:#eef4ef;margin:16px 0;color:#243830}.scene{padding:12px 0;border-bottom:1px solid #e4dccf}.scene:last-child{border-bottom:0}.steps{counter-reset:step} .steps li{list-style:none;margin:0 0 14px;padding:12px 12px 12px 52px;position:relative;background:#fffdf8;border:1px solid #ddd4c4}.steps li:before{counter-increment:step;content:counter(step);position:absolute;left:12px;top:12px;width:28px;height:28px;border-radius:50%;background:#1b4332;color:#f6f1e7;text-align:center;line-height:28px;font-size:14px}#faq{margin-top:8px}details{background:#fffdf8;border:1px solid #d7cebf;margin:0 0 10px;padding:4px 14px}summary{cursor:pointer;font-weight:700;color:#1b4332;padding:12px 0}details p{color:#2a3f36;padding:0 0 14px}footer{background:#14281f;color:#d7e3db;padding:22px 16px;font-size:14px;text-align:center}footer a{color:#d7e3db}@media(max-width:720px){h1{font-size:26px}body{font-size:16px}.paper,.col-side{width:100%}}</style><header><div class=\"brand\">365VPN</div><nav><a href=\"#intro\">简介</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">操作说明</a><a href=\"#plans\">订阅方案</a><a href=\"#clients\">客户端下载</a><a href=\"#faq\">常见问题</a></nav></header><main class=\"wrap\"><p class=\"kicker\">编辑式阅读 · 机场订阅与加速器</p><h1>365VPN</h1><p class=\"lead\">这是一份面向日常使用的 365VPN 说明页：把梯子网络加速、机场订阅与客户端下载放在同一阅读节奏里，先讲清楚它能帮你做什么，再给出可执行的导入步骤，并把篇幅留给问答。</p><div class=\"grid\"><div class=\"col-main\"><article class=\"paper\" id=\"intro\"><h2>品牌简介</h2><p>365VPN 面向需要稳定访问境外站点、处理跨境资料或在公共网络里保护连接路径的用户。本页不把产品写成口号墙，而是按编辑栏的方式拆开三件事：订阅是什么、客户端放在哪、以及连不上时该按什么顺序排查。</p><p>所谓机场订阅，通常是一份可更新的配置地址。你把它导入支持订阅的客户端后，线路列表会随服务端更新，而不必每次手动填写节点。365VPN 的使用方式也落在这条路径上：选套餐、拿到订阅、在客户端更新、再按场景切换策略。</p><div class=\"note\">本页只陈述订阅与客户端的一般流程。具体额度、设备数与线路能力以下方方案模块为准，正文不重复抄写套餐数字。</div><p>若你是第一次接触加速器，建议先读完操作说明，再打开客户端下载区。配置文件本身不是“安装包”，把它交给正确的客户端导入，才是网络加速真正开始的一步。</p></article><section class=\"paper\" id=\"scenes\"><h2>使用场景</h2><div class=\"scene\"><h3>查阅资料与远程协作</h3><p>学术页面、设计资源、跨境文档经常会因网络路径绕远而打不开或加载残缺。把 365VPN 当作访问通道，而不是把所有流量一股脑丢进加速，更利于把办公软件留在直连。</p></div><div class=\"scene\"><h3>流媒体与内容站点</h3><p>不同内容库对线路质量敏感。观看前先在客户端里选择对应策略，失败时更换一次订阅更新，比反复重装软件更有效。</p></div><div class=\"scene\"><h3>出行与公共 Wi-Fi</h3><p>酒店、机场、咖啡馆的网络环境复杂。先连上 365VPN 再登录邮箱或网盘，可以减少明文流量暴露在陌生路由上的机会。</p></div><div class=\"scene\"><h3>开发调试与多区域测试</h3><p>需要对照不同地区的页面表现时，用订阅里的策略分组切换，比系统级反复改代理开关更干净。</p></div></section><section class=\"paper\" id=\"guide\"><h2>操作说明</h2><p>下面按第一次使用的顺序书写。全程不需要额外插件；若某一步失败，先回到常见问题，而不是更换设备。</p><ol class=\"steps\"><li>在本页阅读方案差异，确认流量与设备需求后再订阅。不要把套餐页截图当配置。</li><li>打开客户端下载区，按系统选择对应程序。只从本站给出的入口获取，避免来路不明的安装包。</li><li>安装完成后进入订阅或“从 URL 导入”，粘贴你的机场订阅地址并更新列表。</li><li>选择规则模式：浏览网页可用较为宽松的分流；需要整机走代理时再开全局。游戏与会议软件建议单独观察延迟。</li><li>连接成功后访问一个你原本打不开的页面做验证。若失败，先更新订阅、更换节点组，再检查系统时间与本地防火墙。</li></ol><h3>日常维护</h3><p>订阅不是一次性文件。线路调整后，在客户端里执行一次更新即可。长期不用可在客户端断开连接；续费或更换套餐后，用同一订阅地址刷新，一般不必重新安装。</p></section></div><aside class=\"col-side\"><div class=\"paper\"><h2>本页目录</h2><p><a href=\"#intro\">品牌简介</a><br><a href=\"#scenes\">使用场景</a><br><a href=\"#guide\">操作说明</a><br><a href=\"#plans\">订阅方案</a><br><a href=\"#clients\">客户端下载</a><br><a href=\"#faq\">常见问题（重点）</a></p></div><div class=\"paper\"><h2>阅读提示</h2><p>365VPN 把说明写成栏目而不是海报。右侧这些短句是为了让你在手机上也能跳到真正要办的事：导入订阅、下载客户端、对照问答排错。</p><p>关键词可以记住三个：机场订阅、网络加速、官方下载入口。其余营销句可以忽略。</p></div><div class=\"paper\"><h2>为何把问答放在主位</h2><p>多数人不是在“了解品牌”时卡住，而是在导入失败、分流冲突、设备超限时卡住。所以本页把常见问题做成可逐条展开的正文，而不是页脚点缀。</p></div></aside></div><section class=\"paper\" id=\"plans\"><h2>订阅方案</h2><p>方案由系统按统一价格表注入。请以模块内名称为准选择月付或年付，不要把别处看到的数字抄进订单备注。</p>{{PLANS_HTML}}</section><section class=\"paper\" id=\"clients\"><h2>客户端下载</h2><p>请通过下列入口获取 365VPN 可用的客户端。安装后用订阅地址更新，即可开始网络加速。不同系统的界面名称略有差别，但“订阅 / 导入 / 更新”三步是通用的。</p>{{CLIENTS_HTML}}</section><section id=\"faq\"><h2>常见问题</h2><p>以下问答默认展开标题可见。点开摘要即可阅读完整说明，建议按你卡住的步骤查阅，不必通读。</p><details><summary>365VPN 是什么，和普通浏览器插件有何不同？</summary><p>365VPN 走的是机场订阅加独立客户端的路线。插件往往只能管浏览器窗口，客户端可以按规则分流系统流量，也方便在手机与电脑之间复用同一份订阅。它首先是网络加速与访问通道，而不是内容网站本身。</p></details><details><summary>怎样把机场订阅导入客户端？</summary><p>复制订阅地址，在客户端的订阅栏选择新增或从 URL 导入，保存后执行更新。看到节点或策略组出现即表示导入成功。不要把地址发到公开群，也不要把它写进截图。</p></details><details><summary>客户端下载应该注意什么？</summary><p>只使用本页客户端区域提供的入口。安装时允许必要的网络扩展或 VPN 配置权限，否则系统会拦截隧道。下完不要并行开启多个同类加速器，以免路由表互相覆盖。</p></details><details><summary>哪些场景适合开全局，哪些适合分流？</summary><p>只访问个别境外站点时用分流，让国内应用直连。需要整机走同一出口、或某个 App 不遵守系统代理时再开全局。若会议软件声音卡顿，优先把它加入直连名单，而不是立刻换套餐。</p></details><details><summary>连接成功但网页仍打不开，怎么处理？</summary><p>按这个顺序：更新订阅、更换策略组、检查系统时间是否准确、关闭其他代理或公司网管软件、更换网络（例如从 Wi-Fi 切到蜂窝）。仍失败时，把客户端日志里的报错时间点记下，再去工单说明，比只说“连不上”更有效。</p></details><details><summary>多台设备同时在线要注意什么？</summary><p>同一订阅可以装在多台设备，但同时在线数量以你所选方案为准。超出后常见现象是新设备反复重连或旧设备被踢下线。把长期不用的终端退出登录，比反复重装更干净。</p></details><details><summary>年付和月付怎么选？流量用完会怎样？</summary><p>使用频率稳定、需要少改订单时，年付通常更省事；短期试验则月付更灵活。流量是当月额度概念，用尽后加速会停或降级，具体以方案说明为准。重置周期到了再继续使用，不必重新下载客户端。</p></details></section></main><footer><p>365VPN 官网页面 · 梯子网络加速、加速器与客户端下载说明</p><p><a href=\"#intro\">回到简介</a> · <a href=\"#faq\">常见问题</a> · <a href=\"#clients\">官方下载</a></p></footer>",
+          "hash": "0c4bd47d4eb322df33daa890287ac6a207589e5545df15c7530c1545c7bd9a38",
+          "seo": {
+            "title": "365VPN 官网：梯子网络加速、加速器与客户端下载",
+            "keywords": "365VPN,365VPN官网,365VPN下载,机场订阅,VPN加速器,梯子网络加速,客户端下载,官方下载",
+            "description": "365VPN 官网介绍机场订阅与网络加速用法，覆盖使用场景、操作说明、客户端下载入口及常见问题，便于你完成加速器配置与日常维护。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "webstep.cn",
+    "host": "c.webstep.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "webstep.cn",
+      "url": "https://webstep.cn/",
+      "label": "锂云网络(Liuns)",
+      "apex": "webstep.cn",
+      "kind": null,
+      "identity": "jxedmwqn/page-889b5d63d6c77bffec779e46"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "5489f228698aaff4b7e1abfeee6cd7e90fce1c103d71ee16bcf2e957f9d045fa",
+    "sitemap.xml": "b584bf14f0d3df9f24b1682952ab7306ea6454d4a1cdd0e5172d0214b69a0d86",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "90e552898cba6d1c80f94decfa28028e239dc758d822fea348fa6ab3bec91d0b",
+    "robots.txt": "5e82906624121076cb867e6c2edcd245d8b333ef82ebab801a5ab6b267599dd1",
+    "00d5454e427b591d17bc03df04a5c620.txt": "0b75ec68eb1b5810e24eb0b1d7683c7b21939c04022536223bbe03667c378d23"
+  },
+  "revision": "d01ee90c25f92ff85ee010bd8d14cb24c1ea54cb306e630eab40de2e705c141f"
+}
